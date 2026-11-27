@@ -1,0 +1,10 @@
+data/raw/*.csv
+data/raw/*.zip
+*.zip
+*.duckdb
+*.duckdb.wal
+warehouse/
+outputs/
+__pycache__/
+.pytest_cache/
+.venv/

@@ -30,8 +30,11 @@ data/raw/*.csv ──► raw_trips ──► dq_flags / dq_duplicates ──► 
 Requires Python 3.9+.
 
 ```bash
-git clone <your-repo-url> && cd divvy-pipeline
-python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate
+git clone https://github.com/vyompatel-2210/divvy-pipeline.git
+cd divvy-pipeline
+python -m venv .venv
+.venv\Scripts\Activate.ps1      # Windows PowerShell
+source .venv/bin/activate       # macOS / Linux
 pip install -r requirements.txt
 ```
 
